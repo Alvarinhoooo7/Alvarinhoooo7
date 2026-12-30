@@ -1,83 +1,36 @@
-<div align="center">
+# Hi, I'm Alvaro 👋
 
-# Hola, soy Álvaro 👋
+Electronics & Intelligent Systems Engineer from Chile 🇨🇱
 
-**Ingeniero en Electrónica y Sistemas Inteligentes · Chile 🇨🇱**
+I love building things that connect the physical world with smart software. My favorite kind of work is turning repetitive tasks into thoughtful, reliable workflows, so people can spend more time on what actually matters.
 
-Ingeniero orientado a integrar hardware, automatización y software para construir soluciones conectadas y útiles.
+I enjoy designing hardware and bringing it to life with IoT solutions—from understanding the problem and working with the electronics to connecting a device with the software around it. I'm also into ladder logic, hardwired control, and good old electrical work. And yes, C++ and I have a complicated relationship, but we make it work.
 
-[![GitHub](https://img.shields.io/badge/GitHub-Alvarinhoooo7-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Alvarinhoooo7)
+## What I'm into
 
-</div>
+- **Embedded systems and IoT:** connecting sensors, devices, and software to solve practical problems.
+- **Industrial automation:** PLCs, ladder logic, control systems, and hands-on electrical work.
+- **Useful software:** building tools and automations that make technical workflows simpler and more approachable.
+- **Bringing ideas together:** moving between hardware and software to understand how the complete system behaves.
 
-## Sobre mí
+I like projects where the result has to work beyond the screen: in a workshop, on a device, or out in the real world. That means caring about the details—from how hardware is put together to how someone will use the finished tool.
 
-- Diseño soluciones IoT desde el circuito y el firmware hasta la aplicación.
-- Trabajo con automatización industrial, PLC, lógica ladder y cableado.
-- Desarrollo herramientas que simplifican procesos y tareas técnicas.
-- Actualmente profundizando en sistemas embebidos y conectividad inalámbrica.
+## Featured project
 
-Mi enfoque combina criterio de ingeniería, comprensión del sistema físico y desarrollo de software para llevar ideas desde el prototipo hasta una solución práctica.
+### [PawHaystack — nRF52840 pet tracker](https://github.com/Alvarinhoooo7/pawhaystack-nrf52840)
 
-## Qué hago
+A work-in-progress, open-design concept for a small, low-power Bluetooth LE pet tracker built around the Nordic nRF52840. The project explores how embedded hardware, wireless communication, and a compact form factor could come together in a tracker that makers can inspect and build on.
 
-| Hardware y sistemas embebidos | Automatización industrial | Software y herramientas |
-|:---:|:---:|:---:|
-| IoT · BLE · nRF52840 · Prototipado | PLC · Ladder · Control cableado | C++ · C# · TypeScript · Shell |
+PawHaystack is designed as a Bluetooth beacon—not a GPS or cellular tracker. Its longer-term direction includes exploring crowdsourced finding networks, while keeping power use, privacy, repairability, and honest testing in focus. Network compatibility and real-world performance still need to be validated, so this is an ongoing engineering project rather than a finished product.
 
-## Tecnologías
+## Other work
 
-<div align="center">
+### [TerraSense](https://github.com/Alvarinhoooo7/TerraSence)
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+A project in development that brings together a portable soil and environmental measurement device with a mobile app. The goal is to help make field measurements easier to capture, understand, and revisit—even when an internet connection is unavailable.
 
-</div>
+## A bit more about how I work
 
-## Proyectos destacados
+I enjoy learning by building, testing ideas, and figuring out how the different parts of a system fit together. Sometimes that means writing code; sometimes it means tracing a signal, thinking through a control sequence, or working directly with the hardware. I especially like finding the practical path between a good idea and something people can actually use.
 
-### 📡 [pawhaystack-nrf52840](https://github.com/Alvarinhoooo7/pawhaystack-nrf52840)
-Concepto open-source de un rastreador BLE para mascotas basado en nRF52840 y redes de localización comunitaria.
-
-**Foco:** sistemas embebidos · BLE · redes inalámbricas · ingeniería de producto
-
-### 🛠️ [FIX_BM](https://github.com/Alvarinhoooo7/FIX_BM)
-Herramienta para Windows que repara cámaras BM Pro 2 mediante un proceso simple de un clic, pensado para usuarios sin conocimientos técnicos.
-
-**Foco:** reparación de hardware · automatización · UX técnica
-
-### 🔧 [FIX_BMLITE](https://github.com/Alvarinhoooo7/FIX_BMLITE)
-Versión ligera y optimizada del sistema FIX_BM para flujos de reparación más simples.
-
-**Foco:** C# · Windows · automatización de soporte técnico
-
-### 🌱 [TerraSence](https://github.com/Alvarinhoooo7/TerraSence)
-Prototipo orientado a captura y visualización de información sensible al entorno.
-
-**Foco:** HTML · interfaz web · integración de datos
-
-## GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Alvarinhoooo7&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Alvarinhoooo7&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
-
-</div>
-
-## Actualmente
-
-- Diseñando sistemas embebidos e inalámbricos.
-- Automatizando flujos técnicos repetitivos.
-- Explorando aplicaciones prácticas de IoT e inteligencia artificial.
-- Construyendo proyectos que conecten hardware, software y operación real.
-
-<div align="center">
-
-**Abierto a colaborar en proyectos de electrónica, automatización, IoT y sistemas embebidos.**
-
-</div>
+I'm always glad to connect with people working on electronics, embedded systems, IoT, and automation—or anyone who enjoys making useful things that bridge hardware and software.
