@@ -12,7 +12,7 @@ Ingeniero orientado a integrar hardware, automatización y software para constru
 
 ## Sobre mí
 
-- Diseñó soluciones IoT desde el circuito y el firmware hasta la aplicación.
+- Diseño soluciones IoT desde el circuito y el firmware hasta la aplicación.
 - Trabajo con automatización industrial, PLC, lógica ladder y cableado.
 - Desarrollo herramientas que simplifican procesos y tareas técnicas.
 - Actualmente profundizando en sistemas embebidos y conectividad inalámbrica.
